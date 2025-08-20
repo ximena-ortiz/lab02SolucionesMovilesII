@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/dtBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.softlabs.bet20.architecture.core.view.customViews.CustomActionBar android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/verificationHolder" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="16sp" android:textColor="@color/dtGrayFont" android:id="@+id/infoTextView" android:padding="@dimen/margin2x" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAlignment="center"/>
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x">
+                <com.google.android.material.textfield.TextInputLayout android:textColorHint="@color/dtWhite" android:id="@+id/inputLayout" android:background="@drawable/bg_textinputlayout_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/code" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintTextColor="@color/dtGrayFont" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+                    <com.google.android.material.textfield.TextInputEditText android:textColor="@color/dtWhite" android:id="@+id/inputEditText" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:inputType="number" android:textCursorDrawable="@drawable/cursor_color"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.softlabs.bet20.architecture.core.view.customViews.TimerButton android:id="@+id/resendButton" android:layout_width="50dp" android:layout_height="0dp" android:layout_margin="8dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <TextView android:textColor="@color/salmon" android:id="@+id/inputError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginTop="@dimen/margin05x" android:layout_marginRight="@dimen/margin2x" android:text="@string/invalidValidationCode" android:layout_marginHorizontal="@dimen/margin2x" style="@style/sub1"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.animated.GreenButtonView android:id="@+id/signInButton" android:layout_width="match_parent" android:layout_height="@dimen/largeButtonHeight" android:layout_margin="@dimen/margin2x" android:layout_marginTop="@dimen/margin2x"/>
+        </LinearLayout>
+        <com.softlabs.bet20.architecture.core.common.base.PlaceHolderModelMH android:id="@+id/suspendedLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </FrameLayout>
+</LinearLayout>

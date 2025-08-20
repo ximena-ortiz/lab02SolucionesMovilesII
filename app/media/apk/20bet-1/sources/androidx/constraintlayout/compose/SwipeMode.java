@@ -1,0 +1,140 @@
+package androidx.constraintlayout.compose;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+/* compiled from: TransitionScope.kt */
+@ExperimentalMotionApi
+@Metadata(d1 = {"\u0000 \n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0010\b\u0007\u0018\u0000 \u00192\u00020\u0001:\u0001\u0019BU\b\u0000\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\b\b\u0002\u0010\u0004\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0006\u001a\u00020\u0005\u0012\b\b\u0002\u0010\u0007\u001a\u00020\u0005\u0012\b\b\u0002\u0010\b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\t\u001a\u00020\n\u0012\b\b\u0002\u0010\u000b\u001a\u00020\u0005\u0012\b\b\u0002\u0010\f\u001a\u00020\u0005¢\u0006\u0002\u0010\rR\u0014\u0010\f\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u000e\u0010\u000fR\u0014\u0010\u000b\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0010\u0010\u000fR\u0011\u0010\u0002\u001a\u00020\u0003¢\u0006\b\n\u0000\u001a\u0004\b\u0011\u0010\u0012R\u0014\u0010\t\u001a\u00020\nX\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0013\u0010\u0014R\u0014\u0010\u0007\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0015\u0010\u000fR\u0014\u0010\u0004\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0016\u0010\u000fR\u0014\u0010\u0006\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0017\u0010\u000fR\u0014\u0010\b\u001a\u00020\u0005X\u0080\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0018\u0010\u000f¨\u0006\u001a"}, d2 = {"Landroidx/constraintlayout/compose/SwipeMode;", "", "name", "", "springMass", "", "springStiffness", "springDamping", "springThreshold", "springBoundary", "Landroidx/constraintlayout/compose/SpringBoundary;", "maxVelocity", "maxAcceleration", "(Ljava/lang/String;FFFFLandroidx/constraintlayout/compose/SpringBoundary;FF)V", "getMaxAcceleration$compose_release", "()F", "getMaxVelocity$compose_release", "getName", "()Ljava/lang/String;", "getSpringBoundary$compose_release", "()Landroidx/constraintlayout/compose/SpringBoundary;", "getSpringDamping$compose_release", "getSpringMass$compose_release", "getSpringStiffness$compose_release", "getSpringThreshold$compose_release", "Companion", "compose_release"}, k = 1, mv = {1, 7, 1}, xi = 48)
+/* loaded from: classes3.dex */
+public final class SwipeMode {
+    public static final int $stable = 0;
+    public static final Companion Companion;
+    private static final SwipeMode Spring;
+    private static final SwipeMode Velocity;
+    private final float maxAcceleration;
+    private final float maxVelocity;
+    private final String name;
+    private final SpringBoundary springBoundary;
+    private final float springDamping;
+    private final float springMass;
+    private final float springStiffness;
+    private final float springThreshold;
+
+    public SwipeMode(String name, float f, float f2, float f3, float f4, SpringBoundary springBoundary, float f5, float f6) {
+        Intrinsics.checkNotNullParameter(name, "name");
+        Intrinsics.checkNotNullParameter(springBoundary, "springBoundary");
+        this.name = name;
+        this.springMass = f;
+        this.springStiffness = f2;
+        this.springDamping = f3;
+        this.springThreshold = f4;
+        this.springBoundary = springBoundary;
+        this.maxVelocity = f5;
+        this.maxAcceleration = f6;
+    }
+
+    public final String getName() {
+        return this.name;
+    }
+
+    public final float getSpringMass$compose_release() {
+        return this.springMass;
+    }
+
+    public final float getSpringStiffness$compose_release() {
+        return this.springStiffness;
+    }
+
+    public final float getSpringDamping$compose_release() {
+        return this.springDamping;
+    }
+
+    public final float getSpringThreshold$compose_release() {
+        return this.springThreshold;
+    }
+
+    public /* synthetic */ SwipeMode(String str, float f, float f2, float f3, float f4, SpringBoundary springBoundary, float f5, float f6, int i, DefaultConstructorMarker defaultConstructorMarker) {
+        this(str, (i & 2) != 0 ? 1.0f : f, (i & 4) != 0 ? 400.0f : f2, (i & 8) != 0 ? 10.0f : f3, (i & 16) != 0 ? 0.01f : f4, (i & 32) != 0 ? SpringBoundary.Companion.getOvershoot() : springBoundary, (i & 64) != 0 ? 4.0f : f5, (i & 128) != 0 ? 1.2f : f6);
+    }
+
+    public final SpringBoundary getSpringBoundary$compose_release() {
+        return this.springBoundary;
+    }
+
+    public final float getMaxVelocity$compose_release() {
+        return this.maxVelocity;
+    }
+
+    public final float getMaxAcceleration$compose_release() {
+        return this.maxAcceleration;
+    }
+
+    /* compiled from: TransitionScope.kt */
+    @Metadata(d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010\u0007\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002J8\u0010\u0003\u001a\u00020\u00042\b\b\u0002\u0010\t\u001a\u00020\n2\b\b\u0002\u0010\u000b\u001a\u00020\n2\b\b\u0002\u0010\f\u001a\u00020\n2\b\b\u0002\u0010\r\u001a\u00020\n2\b\b\u0002\u0010\u000e\u001a\u00020\u000fJ\u001a\u0010\u0007\u001a\u00020\u00042\b\b\u0002\u0010\u0010\u001a\u00020\n2\b\b\u0002\u0010\u0011\u001a\u00020\nR\u0011\u0010\u0003\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\u0005\u0010\u0006R\u0011\u0010\u0007\u001a\u00020\u0004¢\u0006\b\n\u0000\u001a\u0004\b\b\u0010\u0006¨\u0006\u0012"}, d2 = {"Landroidx/constraintlayout/compose/SwipeMode$Companion;", "", "()V", "Spring", "Landroidx/constraintlayout/compose/SwipeMode;", "getSpring", "()Landroidx/constraintlayout/compose/SwipeMode;", "Velocity", "getVelocity", "mass", "", "stiffness", "damping", "threshold", "boundary", "Landroidx/constraintlayout/compose/SpringBoundary;", "maxVelocity", "maxAcceleration", "compose_release"}, k = 1, mv = {1, 7, 1}, xi = 48)
+    /* loaded from: classes3.dex */
+    public static final class Companion {
+        public /* synthetic */ Companion(DefaultConstructorMarker defaultConstructorMarker) {
+            this();
+        }
+
+        private Companion() {
+        }
+
+        public final SwipeMode getVelocity() {
+            return SwipeMode.Velocity;
+        }
+
+        public final SwipeMode getSpring() {
+            return SwipeMode.Spring;
+        }
+
+        public static /* synthetic */ SwipeMode Velocity$default(Companion companion, float f, float f2, int i, Object obj) {
+            if ((i & 1) != 0) {
+                f = 4.0f;
+            }
+            if ((i & 2) != 0) {
+                f2 = 1.2f;
+            }
+            return companion.Velocity(f, f2);
+        }
+
+        public final SwipeMode Velocity(float f, float f2) {
+            return new SwipeMode("velocity", 0.0f, 0.0f, 0.0f, 0.0f, null, f, f2, 62, null);
+        }
+
+        public static /* synthetic */ SwipeMode Spring$default(Companion companion, float f, float f2, float f3, float f4, SpringBoundary springBoundary, int i, Object obj) {
+            if ((i & 1) != 0) {
+                f = 1.0f;
+            }
+            if ((i & 2) != 0) {
+                f2 = 400.0f;
+            }
+            float f5 = f2;
+            if ((i & 4) != 0) {
+                f3 = 10.0f;
+            }
+            float f6 = f3;
+            if ((i & 8) != 0) {
+                f4 = 0.01f;
+            }
+            float f7 = f4;
+            if ((i & 16) != 0) {
+                springBoundary = SpringBoundary.Companion.getOvershoot();
+            }
+            return companion.Spring(f, f5, f6, f7, springBoundary);
+        }
+
+        public final SwipeMode Spring(float f, float f2, float f3, float f4, SpringBoundary boundary) {
+            Intrinsics.checkNotNullParameter(boundary, "boundary");
+            return new SwipeMode("spring", f, f2, f3, f4, boundary, 0.0f, 0.0f, 192, null);
+        }
+    }
+
+    static {
+        Companion companion = new Companion(null);
+        Companion = companion;
+        Velocity = Companion.Velocity$default(companion, 0.0f, 0.0f, 3, null);
+        Spring = Companion.Spring$default(companion, 0.0f, 0.0f, 0.0f, 0.0f, null, 31, null);
+    }
+}

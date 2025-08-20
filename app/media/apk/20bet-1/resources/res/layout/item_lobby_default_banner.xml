@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:paddingTop="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16dp" android:layout_marginRight="16dp" android:layout_marginHorizontal="16dp">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:stateListAnimator="@null" app:cardBackgroundColor="@android:color/transparent" app:cardCornerRadius="8dp" app:cardElevation="0dp">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/holder" android:background="@drawable/bg_balance_banner" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="112dp">
+            <ImageView android:id="@+id/fullBannerImg" android:layout_width="0dp" android:layout_height="0dp" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/bannerTextHolder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_marginBottom="16dp" android:layout_marginStart="@dimen/margin2x" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+                <TextView android:id="@+id/bannerHeader" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Bold24"/>
+                <TextView android:textColor="@color/white60" android:id="@+id/bannerLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:maxWidth="@dimen/bannerTextMaxWidth" android:lineSpacingExtra="6dp" style="@style/Reg14"/>
+            </LinearLayout>
+            <ImageView android:id="@+id/rightSideBannerImg" android:layout_width="@dimen/bannerImgWidth" android:layout_height="0dp" android:scaleType="centerCrop" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <ImageView android:id="@+id/badgeNewImage" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_new" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/dtBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.softlabs.bet20.architecture.core.view.customViews.CustomActionBar android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <com.google.android.material.tabs.TabLayout android:layout_gravity="fill_horizontal" android:id="@+id/tabLayout" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/actionBar" style="@style/AppTabLayout"/>
+    <com.softlabs.bet20.architecture.core.view.utils.OnlyVerticalSwipeRefreshLayout android:id="@+id/refreshLayout" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/tabLayout">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@+id/viewPager" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0dp"/>
+    </com.softlabs.bet20.architecture.core.view.utils.OnlyVerticalSwipeRefreshLayout>
+    <androidx.fragment.app.FragmentContainerView android:id="@+id/fragmentContainerView" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/actionBar"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

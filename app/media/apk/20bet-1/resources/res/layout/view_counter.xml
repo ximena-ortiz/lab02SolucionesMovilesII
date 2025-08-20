@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="horizontal" android:id="@+id/prematchCounterLayout" android:background="@drawable/bg_background_corner06" android:paddingTop="2dp" android:paddingBottom="2dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="52dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+    <include android:id="@+id/dayField" layout="@layout/view_prematch_counter_item"/>
+    <TextView android:gravity="center" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="34dp" android:text=":" style="@style/Reg16"/>
+    <include android:id="@+id/hourField" layout="@layout/view_prematch_counter_item"/>
+    <TextView android:gravity="center" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="34dp" android:text=":" style="@style/Reg16"/>
+    <include android:id="@+id/minField" layout="@layout/view_prematch_counter_item"/>
+    <TextView android:gravity="center" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="34dp" android:text=":" style="@style/Reg16"/>
+    <include android:id="@+id/secField" layout="@layout/view_prematch_counter_item"/>
+</LinearLayout>

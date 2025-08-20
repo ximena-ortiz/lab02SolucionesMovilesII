@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:background="@color/dtBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.softlabs.bet20.architecture.core.view.customViews.CustomActionBar android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <com.google.android.material.tabs.TabLayout android:id="@+id/filterView" android:layout_width="match_parent" android:layout_marginTop="@dimen/margin1_5x" android:layout_marginStart="6dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toBottomOf="@+id/actionBar" app:tabMinWidth="1dp" app:tabRippleColor="@null" style="@style/AppTabTransparent"/>
+    <com.softlabs.bet20.architecture.core.view.utils.OnlyVerticalSwipeRefreshLayout android:id="@+id/refreshLayout" android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="@dimen/margin1_5x" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toBottomOf="@+id/filterView">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@+id/viewpager" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </com.softlabs.bet20.architecture.core.view.utils.OnlyVerticalSwipeRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

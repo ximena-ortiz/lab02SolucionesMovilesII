@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:height="96dp" android:width="360dp" android:viewportWidth="360" android:viewportHeight="96">
+    <path android:fillColor="@drawable/res_0x7f080008_ic_bg_forecast_progressbar_with_shadow__0" android:pathData="M24,20L335,20A8,8 0,0 1,343 28L343,60A8,8 0,0 1,335 68L24,68A8,8 0,0 1,16 60L16,28A8,8 0,0 1,24 20z"/>
+    <path android:fillColor="#3e4e63" android:pathData="M24,20L335,20A8,8 0,0 1,343 28L343,60A8,8 0,0 1,335 68L24,68A8,8 0,0 1,16 60L16,28A8,8 0,0 1,24 20z"/>
+</vector>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/routes" app:startDestination="@+id/navigationSplashFragment">
+    <fragment android:label="SplashFragment" android:name="com.softlabs.bet20.architecture.features.start.splash.presentation.SplashFragment" android:id="@+id/navigationSplashFragment">
+        <argument android:name="urlOfApp" app:argType="string" app:nullable="false"/>
+        <action android:id="@+id/action_navigationSplashFragment_to_navigationNeedUpdateFragment" app:destination="@+id/navigationNeedUpdateFragment"/>
+    </fragment>
+    <fragment android:label="DeprecatedAppFragment" android:name="com.softlabs.bet20.architecture.features.start.deprecated_app.DeprecatedAppFragment" android:id="@+id/navigationDeprecatedAppFragment"/>
+    <fragment android:label="NeedUpdateFragment" android:name="com.softlabs.bet20.architecture.features.start.updateapp.presentation.NeedUpdateFragment" android:id="@+id/navigationNeedUpdateFragment"/>
+    <fragment android:label="LoginFragment" android:name="com.softlabs.bet20.architecture.features.start.login.presentation.LoginFragment" android:id="@+id/navigationLoginFragment"/>
+    <fragment android:label="ForgotPasswordFragment" android:name="com.softlabs.bet20.architecture.features.start.passwordRecovery.presentation.ForgotPasswordFragment" android:id="@+id/navigationForgotPasswordFragment"/>
+    <fragment android:label="SelectPrefixFragment" android:name="com.softlabs.bet20.architecture.features.start.passwordRecovery.presentation.SelectPrefixFragment" android:id="@+id/navigationSelectPrefixFragment"/>
+    <fragment android:label="RegistrationFragment" android:name="com.softlabs.bet20.architecture.features.start.registration.presentation.RegistrationFragment" android:id="@+id/navigationRegistrationFragment"/>
+    <fragment android:label="CountryBlockedFragment" android:name="com.softlabs.bet20.architecture.features.start.countryblocked.presentation.CountryBlockedFragment" android:id="@+id/navigationCountryBlockedFragment"/>
+    <fragment android:label="SelectRegistrationDetailFragment" android:name="com.softlabs.bet20.architecture.features.start.registration.presentation.SelectRegistrationDetailFragment" android:id="@+id/navigationSelectRegistrationDetailFragment"/>
+    <fragment android:label="EnvironmentFragment" android:name="com.softlabs.bet20.architecture.features.environmentControl.EnvironmentFragment" android:id="@+id/navigationEnvironmentFragment"/>
+    <fragment android:label="PinFragment" android:name="com.softlabs.bet20.architecture.features.start.pin.presentation.PinFragment" android:id="@+id/navigationPinFragment"/>
+    <fragment android:label="VerificationFragment" android:name="com.softlabs.bet20.architecture.features.start.verification.presentation.VerificationFragment" android:id="@+id/navigationVerificationFragment"/>
+    <fragment android:label="AccountBlockedIdFragment" android:name="com.softlabs.bet20.architecture.features.start.block.AccountBlockedIdFragment" android:id="@+id/navigationAccountBlockedIdFragment"/>
+    <fragment android:label="WebContentFragment" android:name="com.softlabs.bet20.architecture.features.web.presentation.WebContentFragment" android:id="@+id/navigationWebView"/>
+    <fragment android:label="PaySessionLoaderFragment" android:name="com.softlabs.bet20.architecture.features.pay_session.PaySessionLoaderFragment" android:id="@+id/navigationPaySessionLoaderFragment"/>
+    <fragment android:label="KeyboardTypeFragment" android:name="com.softlabs.bet20.architecture.features.keyboardType.presentation.KeyboardTypeFragment" android:id="@+id/navigationKeyboardTypeFragment"/>
+    <fragment android:label="RegistrationCompleteFragment" android:name="com.softlabs.bet20.architecture.features.start.registration.presentation.RegistrationCompleteFragment" android:id="@+id/navigationRegistrationCompleteFragment"/>
+    <fragment android:label="fragment_account_verification" android:name="com.softlabs.bet20.architecture.features.accountVerification.presentation.AccountVerificationFragment" android:id="@+id/navigationAccountVerificationFragment"/>
+    <fragment android:label="fragment_info" android:name="com.softlabs.bet20.architecture.features.accountVerification.presentation.InfoFragment" android:id="@+id/navigationInfoFragment"/>
+    <fragment android:label="fragment_migration" android:name="com.softlabs.bet20.architecture.features.migration.presentation.MigrationFragment" android:id="@+id/navigationMigrationFragment"/>
+    <dialog android:label="BetLimitsPicker" android:name="com.softlabs.bet20.architecture.features.start.registration.presentation.views.betLimitsDialog.BetLimitsPickerDialog" android:id="@+id/navigationBetLimitsPicker"/>
+</navigation>

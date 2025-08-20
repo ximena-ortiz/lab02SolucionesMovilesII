@@ -1,0 +1,141 @@
+package androidx.constraintlayout.compose;
+
+import com.google.firebase.analytics.FirebaseAnalytics;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+/* JADX INFO: Access modifiers changed from: package-private */
+/* compiled from: MotionCarousel.kt */
+@Metadata(d1 = {"\u0000&\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\u001c\n\u0002\u0010\u000e\n\u0000\b\u0082\b\u0018\u00002\u00020\u0001B-\u0012\u0006\u0010\u0002\u001a\u00020\u0003\u0012\u0006\u0010\u0004\u001a\u00020\u0005\u0012\u0006\u0010\u0006\u001a\u00020\u0005\u0012\u0006\u0010\u0007\u001a\u00020\b\u0012\u0006\u0010\t\u001a\u00020\b¢\u0006\u0002\u0010\nJ\t\u0010\u001b\u001a\u00020\u0003HÆ\u0003J\t\u0010\u001c\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001d\u001a\u00020\u0005HÆ\u0003J\t\u0010\u001e\u001a\u00020\bHÆ\u0003J\t\u0010\u001f\u001a\u00020\bHÆ\u0003J;\u0010 \u001a\u00020\u00002\b\b\u0002\u0010\u0002\u001a\u00020\u00032\b\b\u0002\u0010\u0004\u001a\u00020\u00052\b\b\u0002\u0010\u0006\u001a\u00020\u00052\b\b\u0002\u0010\u0007\u001a\u00020\b2\b\b\u0002\u0010\t\u001a\u00020\bHÆ\u0001J\u0013\u0010!\u001a\u00020\b2\b\u0010\"\u001a\u0004\u0018\u00010\u0001HÖ\u0003J\t\u0010#\u001a\u00020\u0005HÖ\u0001J\t\u0010$\u001a\u00020%HÖ\u0001R\u001a\u0010\t\u001a\u00020\bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000b\u0010\f\"\u0004\b\r\u0010\u000eR\u001a\u0010\u0002\u001a\u00020\u0003X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u000f\u0010\u0010\"\u0004\b\u0011\u0010\u0012R\u001a\u0010\u0004\u001a\u00020\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0013\u0010\u0014\"\u0004\b\u0015\u0010\u0016R\u001a\u0010\u0007\u001a\u00020\bX\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0017\u0010\f\"\u0004\b\u0018\u0010\u000eR\u001a\u0010\u0006\u001a\u00020\u0005X\u0086\u000e¢\u0006\u000e\n\u0000\u001a\u0004\b\u0019\u0010\u0014\"\u0004\b\u001a\u0010\u0016¨\u0006&"}, d2 = {"Landroidx/constraintlayout/compose/CarouselState;", "", "direction", "Landroidx/constraintlayout/compose/MotionCarouselDirection;", FirebaseAnalytics.Param.INDEX, "", "targetIndex", "snapping", "", "animating", "(Landroidx/constraintlayout/compose/MotionCarouselDirection;IIZZ)V", "getAnimating", "()Z", "setAnimating", "(Z)V", "getDirection", "()Landroidx/constraintlayout/compose/MotionCarouselDirection;", "setDirection", "(Landroidx/constraintlayout/compose/MotionCarouselDirection;)V", "getIndex", "()I", "setIndex", "(I)V", "getSnapping", "setSnapping", "getTargetIndex", "setTargetIndex", "component1", "component2", "component3", "component4", "component5", "copy", "equals", "other", "hashCode", "toString", "", "compose_release"}, k = 1, mv = {1, 7, 1}, xi = 48)
+/* loaded from: classes3.dex */
+public final class CarouselState {
+    private boolean animating;
+    private MotionCarouselDirection direction;
+    private int index;
+    private boolean snapping;
+    private int targetIndex;
+
+    public static /* synthetic */ CarouselState copy$default(CarouselState carouselState, MotionCarouselDirection motionCarouselDirection, int i, int i2, boolean z, boolean z2, int i3, Object obj) {
+        if ((i3 & 1) != 0) {
+            motionCarouselDirection = carouselState.direction;
+        }
+        if ((i3 & 2) != 0) {
+            i = carouselState.index;
+        }
+        int i4 = i;
+        if ((i3 & 4) != 0) {
+            i2 = carouselState.targetIndex;
+        }
+        int i5 = i2;
+        if ((i3 & 8) != 0) {
+            z = carouselState.snapping;
+        }
+        boolean z3 = z;
+        if ((i3 & 16) != 0) {
+            z2 = carouselState.animating;
+        }
+        return carouselState.copy(motionCarouselDirection, i4, i5, z3, z2);
+    }
+
+    public final MotionCarouselDirection component1() {
+        return this.direction;
+    }
+
+    public final int component2() {
+        return this.index;
+    }
+
+    public final int component3() {
+        return this.targetIndex;
+    }
+
+    public final boolean component4() {
+        return this.snapping;
+    }
+
+    public final boolean component5() {
+        return this.animating;
+    }
+
+    public final CarouselState copy(MotionCarouselDirection direction, int i, int i2, boolean z, boolean z2) {
+        Intrinsics.checkNotNullParameter(direction, "direction");
+        return new CarouselState(direction, i, i2, z, z2);
+    }
+
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof CarouselState) {
+            CarouselState carouselState = (CarouselState) obj;
+            return this.direction == carouselState.direction && this.index == carouselState.index && this.targetIndex == carouselState.targetIndex && this.snapping == carouselState.snapping && this.animating == carouselState.animating;
+        }
+        return false;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public int hashCode() {
+        int hashCode = ((((this.direction.hashCode() * 31) + this.index) * 31) + this.targetIndex) * 31;
+        boolean z = this.snapping;
+        int i = z;
+        if (z != 0) {
+            i = 1;
+        }
+        int i2 = (hashCode + i) * 31;
+        boolean z2 = this.animating;
+        return i2 + (z2 ? 1 : z2 ? 1 : 0);
+    }
+
+    public String toString() {
+        return "CarouselState(direction=" + this.direction + ", index=" + this.index + ", targetIndex=" + this.targetIndex + ", snapping=" + this.snapping + ", animating=" + this.animating + ')';
+    }
+
+    public CarouselState(MotionCarouselDirection direction, int i, int i2, boolean z, boolean z2) {
+        Intrinsics.checkNotNullParameter(direction, "direction");
+        this.direction = direction;
+        this.index = i;
+        this.targetIndex = i2;
+        this.snapping = z;
+        this.animating = z2;
+    }
+
+    public final MotionCarouselDirection getDirection() {
+        return this.direction;
+    }
+
+    public final void setDirection(MotionCarouselDirection motionCarouselDirection) {
+        Intrinsics.checkNotNullParameter(motionCarouselDirection, "<set-?>");
+        this.direction = motionCarouselDirection;
+    }
+
+    public final int getIndex() {
+        return this.index;
+    }
+
+    public final void setIndex(int i) {
+        this.index = i;
+    }
+
+    public final int getTargetIndex() {
+        return this.targetIndex;
+    }
+
+    public final void setTargetIndex(int i) {
+        this.targetIndex = i;
+    }
+
+    public final boolean getSnapping() {
+        return this.snapping;
+    }
+
+    public final void setSnapping(boolean z) {
+        this.snapping = z;
+    }
+
+    public final boolean getAnimating() {
+        return this.animating;
+    }
+
+    public final void setAnimating(boolean z) {
+        this.animating = z;
+    }
+}

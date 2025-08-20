@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/ic_deposit" android:id="@+id/actionDeposit" android:visible="false" android:orderInCategory="10" android:title="Deposit" app:showAsAction="withText|always"/>
+    <item android:icon="@drawable/action_user" android:id="@+id/actionUser" android:visible="false" android:orderInCategory="10" android:title="Profile" app:actionLayout="@layout/action_user_deposit" app:showAsAction="always"/>
+</menu>

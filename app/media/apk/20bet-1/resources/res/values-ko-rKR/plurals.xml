@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="other">%s 결과</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="other">%s일 남음</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="other">%s시간 남음</item>
+    </plurals>
+</resources>

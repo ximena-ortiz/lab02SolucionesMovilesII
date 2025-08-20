@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin2x" android:weightSum="3">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin2x" android:weightSum="3">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin2x" android:weightSum="3">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin2x" android:weightSum="3">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1x" android:layout_marginRight="@dimen/margin1x" android:layout_weight="1" android:layout_marginHorizontal="@dimen/margin1x">
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="match_parent" android:layout_height="100dp"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:layout_width="85dp" android:layout_height="38dp" android:layout_marginTop="@dimen/margin1x"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:background="@drawable/bg_loader_fade" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</FrameLayout>

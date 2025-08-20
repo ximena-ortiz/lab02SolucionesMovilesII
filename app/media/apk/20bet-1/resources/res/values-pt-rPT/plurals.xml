@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="one">%s resultado</item>
+        <item quantity="other">%s resultados</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="one">Falta %s dia</item>
+        <item quantity="other">Faltam %s dias</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Avançar %d segundo</item>
+        <item quantity="other">Avançar %d segundos</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Retroceder %d segundo</item>
+        <item quantity="other">Retroceder %d segundos</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="one">%s hora restante</item>
+        <item quantity="other">%s horas restantes</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d nova notificação</item>
+        <item quantity="other">%d novas notificações</item>
+    </plurals>
+</resources>

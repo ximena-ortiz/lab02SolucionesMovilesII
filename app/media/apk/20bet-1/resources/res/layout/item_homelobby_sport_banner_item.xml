@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:paddingTop="8dp" android:paddingBottom="8dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="16dp" android:layout_marginStart="8dp" android:paddingVertical="8dp">
+    <FrameLayout android:orientation="vertical" android:id="@+id/banner" android:background="@drawable/bg_live_banner_background" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="6dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@+id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:layout_alignParentTop="true" android:layout_marginStart="16dp" android:layout_alignParentStart="true" style="@style/Bold24"/>
+            <TextView android:textColor="@color/white60" android:id="@+id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:layout_below="@+id/title" android:layout_marginStart="16dp" android:layout_alignParentStart="true" style="@style/Reg16"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="26dp" android:layout_marginBottom="16dp" android:layout_below="@+id/subtitle" android:layout_marginStart="16dp">
+                <ImageView android:id="@+id/sportIcon1" android:background="@drawable/bg_circle_white20" android:padding="2dp" android:visibility="invisible" android:layout_width="16dp" android:layout_height="16dp" android:src="@drawable/ic_sport_def"/>
+                <ImageView android:id="@+id/sportIcon2" android:background="@drawable/bg_circle_white20" android:padding="2dp" android:visibility="invisible" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="4dp"/>
+                <ImageView android:id="@+id/sportIcon3" android:background="@drawable/bg_circle_white20" android:padding="2dp" android:visibility="invisible" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="4dp"/>
+                <ImageView android:id="@+id/sportIcon4" android:background="@drawable/bg_circle_white20" android:padding="2dp" android:visibility="invisible" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="4dp"/>
+                <ImageView android:id="@+id/sportIcon5" android:background="@drawable/bg_circle_white20" android:padding="2dp" android:visibility="invisible" android:layout_width="16dp" android:layout_height="16dp" android:layout_marginStart="4dp"/>
+                <TextView android:textColor="@color/white60" android:id="@+id/otherSportsCount" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4dp" style="@style/Reg12"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+    <com.softlabs.bet20.architecture.core.view.customViews.animated.LoaderView android:id="@+id/loader" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0dp" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/userProfile" android:background="@color/dtBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:id="@+id/actionBar" android:background="@drawable/bg_user_profile_action_bar" android:layout_width="match_parent" android:layout_height="104dp">
+        <TextView android:textSize="24sp" android:textColor="@color/dtWhite" android:gravity="center" android:id="@+id/avatarTextView" android:background="@drawable/bg_user_profile_icon" android:layout_width="@dimen/cellHeight" android:layout_height="@dimen/cellHeight" android:layout_marginBottom="@dimen/margin2x" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/margin2x" android:layout_alignParentStart="true"/>
+        <TextView android:textColor="@color/dtWhite" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/tvUsername" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignTop="@+id/userInfoIcon" android:layout_alignBottom="@+id/userInfoIcon" android:layout_marginStart="@dimen/margin1x" android:layout_marginEnd="@dimen/margin2x" android:layout_toStartOf="@+id/userInfoIcon" android:layout_toEndOf="@+id/avatarTextView" style="@style/TextViewActionBar"/>
+        <FrameLayout android:id="@+id/userInfoIcon" android:background="@drawable/bg_user_profile_icon" android:layout_width="@dimen/cellHeight" android:layout_height="@dimen/cellHeight" android:layout_marginBottom="@dimen/margin2x" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/margin1x" android:layout_toStartOf="@+id/settingsIcon">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_user"/>
+        </FrameLayout>
+        <FrameLayout android:id="@+id/settingsIcon" android:background="@drawable/bg_user_profile_icon" android:layout_width="@dimen/cellHeight" android:layout_height="@dimen/cellHeight" android:layout_marginBottom="@dimen/margin2x" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/margin2x" android:layout_alignParentEnd="true">
+            <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_settings"/>
+        </FrameLayout>
+    </RelativeLayout>
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@+id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x">
+                <include android:id="@+id/balanceView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin2x" layout="@layout/item_homelobby_user_balance_banner"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/withdrawalView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/accountVerificationView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/transactionHistoryView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <LinearLayout android:orientation="vertical" android:id="@+id/promotionsLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin3x">
+                    <TextView android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/activePromotions" style="@style/h4"/>
+                    <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/vipSportView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin05x"/>
+                    <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/vipCasinoView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/casinoBonusView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/sportBonusView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                    <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/promotionHistoryView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <TextView android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin3x" android:text="@string/other" style="@style/h4"/>
+                <View android:layout_width="match_parent" android:layout_height="@dimen/margin05x"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/betLimitsView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/supportView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/aboutView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/gamingToolsView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin3x"/>
+                <View android:id="@+id/spacer" android:layout_width="match_parent" android:layout_height="24dp"/>
+            </LinearLayout>
+        </ScrollView>
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+package java8.util.stream;
+
+import java8.util.function.Consumer;
+/* loaded from: classes6.dex */
+final /* synthetic */ class StreamSpliterators$WrappingSpliterator$$Lambda$1 implements Consumer {
+    private final SpinedBuffer arg$1;
+
+    private StreamSpliterators$WrappingSpliterator$$Lambda$1(SpinedBuffer spinedBuffer) {
+        this.arg$1 = spinedBuffer;
+    }
+
+    public static Consumer lambdaFactory$(SpinedBuffer spinedBuffer) {
+        return new StreamSpliterators$WrappingSpliterator$$Lambda$1(spinedBuffer);
+    }
+
+    @Override // java8.util.function.Consumer
+    public void accept(Object obj) {
+        this.arg$1.accept(obj);
+    }
+}

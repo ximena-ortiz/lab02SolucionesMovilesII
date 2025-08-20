@@ -1,0 +1,53 @@
+package com.softlabs.core_ui.presentation.components.button;
+
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.ComposerKt;
+import androidx.compose.runtime.internal.ComposableLambdaKt;
+import kotlin.Metadata;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function0;
+import kotlin.jvm.functions.Function2;
+/* compiled from: ForecastRandomButton.kt */
+@Metadata(k = 3, mv = {1, 9, 0}, xi = 48)
+/* loaded from: classes6.dex */
+public final class ComposableSingletons$ForecastRandomButtonKt {
+    public static final ComposableSingletons$ForecastRandomButtonKt INSTANCE = new ComposableSingletons$ForecastRandomButtonKt();
+
+    /* renamed from: lambda-1  reason: not valid java name */
+    public static Function2<Composer, Integer, Unit> f106lambda1 = ComposableLambdaKt.composableLambdaInstance(-959819182, false, new Function2<Composer, Integer, Unit>() { // from class: com.softlabs.core_ui.presentation.components.button.ComposableSingletons$ForecastRandomButtonKt$lambda-1$1
+        @Override // kotlin.jvm.functions.Function2
+        public /* bridge */ /* synthetic */ Unit invoke(Composer composer, Integer num) {
+            invoke(composer, num.intValue());
+            return Unit.INSTANCE;
+        }
+
+        public final void invoke(Composer composer, int i) {
+            if ((i & 11) == 2 && composer.getSkipping()) {
+                composer.skipToGroupEnd();
+                return;
+            }
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventStart(-959819182, i, -1, "com.softlabs.core_ui.presentation.components.button.ComposableSingletons$ForecastRandomButtonKt.lambda-1.<anonymous> (ForecastRandomButton.kt:67)");
+            }
+            ForecastRandomButtonKt.ForecastRandomButton(null, null, new Function0<Unit>() { // from class: com.softlabs.core_ui.presentation.components.button.ComposableSingletons$ForecastRandomButtonKt$lambda-1$1.1
+                /* renamed from: invoke  reason: avoid collision after fix types in other method */
+                public final void invoke2() {
+                }
+
+                @Override // kotlin.jvm.functions.Function0
+                public /* bridge */ /* synthetic */ Unit invoke() {
+                    invoke2();
+                    return Unit.INSTANCE;
+                }
+            }, composer, 384, 3);
+            if (ComposerKt.isTraceInProgress()) {
+                ComposerKt.traceEventEnd();
+            }
+        }
+    });
+
+    /* renamed from: getLambda-1$core_ui_bet20com_productionRelease  reason: not valid java name */
+    public final Function2<Composer, Integer, Unit> m7145getLambda1$core_ui_bet20com_productionRelease() {
+        return f106lambda1;
+    }
+}

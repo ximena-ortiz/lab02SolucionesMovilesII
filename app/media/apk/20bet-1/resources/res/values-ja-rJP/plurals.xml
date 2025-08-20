@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="other">%s の成果</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="other">残り%s日</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="other">残り%s時間</item>
+    </plurals>
+</resources>

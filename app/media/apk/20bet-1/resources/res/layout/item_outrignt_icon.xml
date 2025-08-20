@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android" android:textSize="8sp" android:textColor="@color/dtWhite" android:gravity="center" android:layout_gravity="center" android:background="@drawable/bg_item_outright" android:paddingLeft="4dp" android:paddingRight="4dp" android:layout_width="wrap_content" android:layout_height="@dimen/live_item_height" android:text="@string/outright" android:textAllCaps="true" android:fontFamily="@font/betfont" android:letterSpacing="0.09" android:paddingHorizontal="4dp"/>

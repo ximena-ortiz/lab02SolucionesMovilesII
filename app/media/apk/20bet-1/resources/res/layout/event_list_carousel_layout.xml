@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textColor="@color/dtGrayFont" android:id="@+id/marketDescription1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_alignParentStart="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/Reg12"/>
+        <TextView android:textColor="@color/dtGrayFont" android:id="@+id/marketDescription2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_alignParentStart="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/Reg12"/>
+        <TextView android:textColor="@color/dtGrayFont" android:id="@+id/marketDescription3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_alignParentStart="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/Reg12"/>
+        <TextView android:textColor="@color/dtGrayFont" android:id="@+id/marketDescription4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="8dp" android:layout_alignParentStart="true" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" style="@style/Reg12"/>
+        <LinearLayout android:layout_gravity="end|top" android:orientation="horizontal" android:id="@+id/indicatorLayout" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:layout_marginEnd="8dp">
+            <ImageView android:id="@+id/scroll_indicator_1" android:background="@drawable/bg_circle_white30" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginEnd="4dp"/>
+            <ImageView android:id="@+id/scroll_indicator_2" android:background="@drawable/bg_circle_white30" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginEnd="4dp"/>
+            <ImageView android:id="@+id/scroll_indicator_3" android:background="@drawable/bg_circle_white30" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginEnd="4dp"/>
+            <ImageView android:id="@+id/scroll_indicator_4" android:background="@drawable/bg_circle_white30" android:layout_width="6dp" android:layout_height="6dp" android:layout_marginEnd="1dp"/>
+        </LinearLayout>
+    </FrameLayout>
+    <com.airbnb.epoxy.EpoxyRecyclerView android:id="@+id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0"/>
+</LinearLayout>

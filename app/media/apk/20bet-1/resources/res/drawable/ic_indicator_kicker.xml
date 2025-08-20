@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android" xmlns:aapt="http://schemas.android.com/aapt" android:height="10dp" android:width="10dp" android:viewportWidth="10" android:viewportHeight="10">
+    <path android:fillColor="@drawable/res_0x7f080107_ic_indicator_kicker__0" android:pathData="M0,0H5C7.7614,0 10,2.2386 10,5V5C10,7.7614 7.7614,10 5,10H0V0Z"/>
+</vector>

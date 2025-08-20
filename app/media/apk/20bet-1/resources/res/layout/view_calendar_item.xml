@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/root" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="@dimen/largeButtonHeight" android:minWidth="60dp">
+    <TextView android:textSize="14sp" android:textColor="@color/dtGrayFont" android:ellipsize="end" android:gravity="center_vertical" android:id="@+id/dateTextView" android:layout_width="wrap_content" android:layout_height="24dp" android:layout_marginTop="5dp" android:text="30" android:lines="1" android:fontFamily="@font/roboto_bold"/>
+    <TextView android:textSize="10sp" android:textColor="@color/dtGrayFont" android:ellipsize="end" android:id="@+id/dowTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MON" android:lines="1" android:fontFamily="@font/roboto_regular" android:layout_marginStart="10dp" android:layout_marginEnd="10dp"/>
+</LinearLayout>

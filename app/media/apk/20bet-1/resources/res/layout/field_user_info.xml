@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/dtBackground" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:id="@+id/actionHolder" android:background="@drawable/bg_textinputlayout_border" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56dp">
+        <TextView android:textSize="16sp" android:textColor="@color/dtWhite" android:layout_gravity="center_vertical" android:id="@+id/hint" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1_5x" android:contentDescription="hint"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/textHolder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin1_5x" android:layout_marginTop="@dimen/margin1x" android:contentDescription="textHolder">
+            <TextView android:textSize="12sp" android:textColor="@color/dtGrayFont" android:layout_gravity="center_vertical" android:id="@+id/upperHint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="upperHint"/>
+            <TextView android:textSize="16sp" android:textColor="@color/dtWhite" android:layout_gravity="center_vertical" android:id="@+id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="text"/>
+        </LinearLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/inputHolder" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="inputHolder">
+        <com.google.android.material.textfield.TextInputLayout android:theme="@style/TextInputLayoutAppearance" android:textColorHint="@color/dtWhite" android:id="@+id/inputLayout" android:background="@drawable/bg_textinputlayout_border" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="inputLayout" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintTextColor="@color/dtWhite" app:placeholderTextColor="@color/dtWhite">
+            <com.google.android.material.textfield.TextInputEditText android:textColor="@color/dtWhite" android:id="@+id/inputText" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:inputType="text" android:contentDescription="inputText" android:textCursorDrawable="@drawable/cursor_color" android:paddingStart="12dp"/>
+        </com.google.android.material.textfield.TextInputLayout>
+    </FrameLayout>
+    <TextView android:textColor="@color/salmon" android:id="@+id/inputError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:contentDescription="inputError" android:animateLayoutChanges="true" style="@style/sub1"/>
+    <View android:id="@+id/spacer" android:layout_width="match_parent" android:layout_height="8dp"/>
+</LinearLayout>

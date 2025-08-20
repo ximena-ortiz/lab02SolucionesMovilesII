@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=0.5">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Cashier</title>
+    <script type=text/javascript src='https://pay.paymentiq.io/cashier/cashier.js'></script>
+    <style> html, body {
+        margin: 0px;
+        overflow: hidden;
+    }
+
+    #cashier {
+        height: 100vh;
+    }
+    </style>
+</head>
+<body>
+<div id='cashier'></div>
+<script>
+    const CashierInstance = new _PaymentIQCashier('#cashier', {
+        method: 'f_method',
+        containerWidth: '400px',
+        containerHeight: '100vh',
+        predefinedAmounts: [
+            20,
+            50,
+            100,
+            200,
+            500,
+        ],
+            merchantId: f_merchantId,
+            listType: 'list',
+            userId: f_userId,
+            sessionId: 'f_sessionId',
+            environment: 'f_environment',
+            accountDelete: false,
+            accountId: '',
+            trackingPixels: null,
+            additionalCashierText: true,
+            allowCancelPendingWithdrawal: false,
+            allowUserToDisableCancelWithdrawals: false,
+            amount: null,
+            font: 'google, Roboto',
+            bonusCode: 'f_bonus',
+            channelId: null,
+            country: '',
+            errorMsgTxRefId: false,
+            feeAmount: [],
+            gaTag: null,
+            globalSubmit: false,
+            history: false,
+            isMobile: false,
+            layout: 'horizontal',
+            listRadio: false,
+            logoFullWidth: true,
+            logoSize: '150',
+            logoUrl: '',
+            mode: 'gambling',
+            pmListLimit: '20',
+            pollLimit: 5,
+            predefinedValues: true,
+            preventCancelWithdrawal: false,
+            providerType: null,
+            receiptAmountDisplayStyle: 'symbol',
+            receiptAmountTransactionStyle: 'TxAmount',
+            receiptExcludeKeys: [],
+            showReceipt: true,
+            saveAccountOption: false,
+            scrollToOffset: 0,
+            scrollToPm: 'nearest',
+            selectlastusedtxmethod: false,
+            showAccounts: 'inline',
+            showAmountLimits: true,
+            showBonusCode: true,
+            showFee: false,
+            showFooter: true,
+            showHeader: true,
+            showListHeaders: true,
+            showTermsConditions: false,
+            showTransactionOverview: true,
+            singlePageFlow: false,
+            storeAccount: true,
+            tabs: false,
+            zebraffeLoader: true,
+            showTransactionsOnly: false,
+            hideTxOverview: false,
+            allowMobilePopup: false,
+            receiptBackBtn: true,
+
+            theme: {
+                input: {
+                    color: '#131415',
+                    fontSize: '15px',
+                    height: '50px',
+                    borderRadius: '20px',
+                },
+                inputbackground: {
+                    color: '#FFFFFF',
+                },
+                labels: {
+                    color: '#798597',
+                    fontSize: '10px',
+                },
+                headings: {
+                    color: '#152a47',
+                    fontSize: '17px',
+                },
+                loader: {
+                    color: '#1f375b',
+                },
+                error: {
+                    color: '#fe5151',
+                },
+                buttons: {
+                    color: '#0fa810',
+                },
+                headerbackground: {
+                    color: '#1f375b',
+                },
+                background: {
+                    color: '#FFFFFF',
+                },
+                cashierbackground: {
+                    color: '#FFFFFF',
+                },
+                cardbackground: {
+                    color: 'transparent',
+                },
+                border: {
+                    radius: '20px',
+                },
+                margin: {
+                    size: '14px',
+                },
+                creditcardicons: {
+                    creditcardUrl: '',
+                    cvvUrl: null,
+                    expirydateUrl: null,
+                },
+            },
+        }, (api) => {
+            api.on({
+                update: (data) => {
+                    console.log('The passed in data was set', data);
+                },
+                success: (data) => {
+                    setSuccess(true);
+                    console.log('Transaction was completed successfully', data);
+                },
+                failure: (data) => {
+                    setSuccess(true);
+                    console.log('Transaction failed', data);
+                }
+            })
+            api.set({
+                config: {
+                    amount: 10
+                }
+            })
+        api.css("html: 'overflow-y: auto !important'");
+        }
+    )
+
+</script>
+</body>
+</html>

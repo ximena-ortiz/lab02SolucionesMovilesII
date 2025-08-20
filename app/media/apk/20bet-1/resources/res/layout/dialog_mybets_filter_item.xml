@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/radioRoot" android:background="@drawable/bg_item_sportmenu" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginTop="@dimen/margin1x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x">
+    <RadioButton android:id="@+id/radioButton" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/margin2x" android:buttonTint="@drawable/sel_radio_button"/>
+    <TextView android:textColor="@color/dtGrayFont" android:id="@+id/higherTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin05x" android:layout_marginBottom="@dimen/margin05x" android:text="@string/betStatusAll" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/margin1x" android:layout_toEndOf="@+id/radioButton" style="@style/body1"/>
+</RelativeLayout>

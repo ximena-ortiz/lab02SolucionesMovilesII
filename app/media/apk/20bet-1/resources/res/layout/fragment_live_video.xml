@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp">
+    <androidx.cardview.widget.CardView android:layout_gravity="center_horizontal" android:id="@+id/videoPlayerContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="@dimen/margin1x">
+        <com.google.android.exoplayer2.ui.PlayerView android:layout_gravity="center_horizontal" android:id="@+id/playerView" android:layout_width="match_parent" android:layout_height="match_parent" app:controller_layout_id="@layout/custom_exoplayer_controller" app:resize_mode="fill" app:show_buffering="always" app:show_shuffle_button="true"/>
+        <ProgressBar android:layout_gravity="center" android:id="@+id/progressBarVideo" android:visibility="gone" android:layout_width="80dp" android:layout_height="80dp"/>
+        <VideoView android:layout_gravity="fill" android:id="@+id/noInternetHolder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <TextView android:layout_gravity="center" android:id="@+id/noInternetText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/noInternetConnectionNocaps" style="@style/body1"/>
+    </androidx.cardview.widget.CardView>
+    <include android:layout_gravity="center_horizontal" android:id="@+id/signInUp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3dp" layout="@layout/layout_sign_in_up_video_stream"/>
+    <View android:layout_gravity="center_horizontal" android:id="@+id/outlinePlayer" android:background="@drawable/bg_border_player_view" android:layout_width="match_parent" android:layout_height="204dp"/>
+</FrameLayout>

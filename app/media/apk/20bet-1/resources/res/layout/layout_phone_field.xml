@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/inputHeight" android:layout_marginTop="@dimen/margin2x" android:alpha="0.5">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:background="@drawable/bg_details_field" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <TextView android:textSize="12sp" android:textColor="@color/dtGrayFont" android:id="@+id/phoneCodeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin1x" android:text="@string/code" android:layout_marginStart="@dimen/margin1_5x" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" app:layout_constraintStart_toStartOf="@+id/phoneCodeLabel" app:layout_constraintTop_toBottomOf="@+id/phoneCodeLabel">
+            <ImageView android:id="@+id/phoneFlag" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginTop="1dp" android:src="@drawable/ic_earth" android:layout_marginEnd="4dp" app:layout_constraintStart_toStartOf="@+id/phoneCodeLabel" app:layout_constraintTop_toBottomOf="@+id/phoneCodeLabel"/>
+            <TextView android:id="@+id/phoneCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+254" android:layout_marginEnd="@dimen/margin2_5x" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/phoneFlag" app:layout_constraintTop_toBottomOf="@+id/phoneCodeLabel" style="@style/body1"/>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_details_field" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/margin1x">
+        <TextView android:textSize="12sp" android:textColor="@color/dtGrayFont" android:id="@+id/phoneLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin1x" android:text="@string/phoneNumber" android:layout_marginStart="@dimen/margin1_5x" android:layout_marginEnd="@dimen/margin2x"/>
+        <TextView android:id="@+id/phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2dp" android:layout_marginStart="@dimen/margin1_5x" android:layout_marginEnd="@dimen/margin2x" style="@style/body1"/>
+    </LinearLayout>
+</LinearLayout>

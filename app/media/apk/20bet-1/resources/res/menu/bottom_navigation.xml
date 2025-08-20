@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/ic_navitem_lobby" android:id="@+id/navigationLobby" android:title="@string/lobby"/>
+    <item android:icon="@drawable/ic_navitem_live" android:id="@+id/navigationLive" android:title="@string/live"/>
+    <item android:id="@+id/navigationMore" android:title=""/>
+    <item android:icon="@drawable/ic_navitem_mybets" android:id="@+id/navigationMyBets" android:title="@string/myBets"/>
+    <item android:icon="@drawable/ic_navitem_user" android:id="@+id/navigationUserProfile" android:title="@string/profile"/>
+</menu>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/background" android:background="@drawable/bg_all_screens" android:layout_width="match_parent" android:layout_height="match_parent" android:forceDarkAllowed="false">
+    <com.softlabs.bet20.architecture.features.start.pin.presentation.PinView android:id="@+id/pinView" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintTop_toTopOf="0"/>
+    <TextView android:textStyle="bold" android:id="@+id/signOutButton" android:padding="@dimen/margin1x" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/margin2_5x" android:text="@string/signOut" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textAllCaps="true" android:textAlignment="center" app:layout_constraintBottom_toTopOf="@+id/internetText" style="@style/Bold16"/>
+    <TextView android:id="@+id/internetText" android:visibility="gone" app:layout_constraintBottom_toBottomOf="0" style="@style/internetError"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

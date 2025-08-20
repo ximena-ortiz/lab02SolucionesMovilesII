@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="res_0x7f0c0000_android_credentials_type_password_credential">Senha</string>
+    <string name="res_0x7f0c0001_androidx_credentials_type_public_key_credential">Chave de acesso</string>
+    <string name="copy_toast_msg">Link copiado para a área de transferência</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+</resources>

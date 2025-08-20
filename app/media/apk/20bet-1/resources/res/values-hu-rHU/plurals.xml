@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="one">%s eredmény</item>
+        <item quantity="other">%s eredmények</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="one">%s nap maradt</item>
+        <item quantity="other">%s nap van hátra</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="one">%s óra maradt</item>
+        <item quantity="other">%s óra maradt</item>
+    </plurals>
+</resources>

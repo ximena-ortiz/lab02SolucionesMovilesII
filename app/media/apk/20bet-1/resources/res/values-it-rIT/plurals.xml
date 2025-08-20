@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="one">%s risultato</item>
+        <item quantity="other">%s risultati</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="one">%s giorno rimanente</item>
+        <item quantity="other">%s giorni rimanenti</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="one">%s ora rimanente</item>
+        <item quantity="other">%s ore rimanenti</item>
+    </plurals>
+</resources>

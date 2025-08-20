@@ -1,0 +1,10 @@
+package com.airbnb.epoxy;
+
+import android.view.View;
+import com.airbnb.epoxy.EpoxyModel;
+/* loaded from: classes4.dex */
+interface BaseEpoxyTouchCallback<T extends EpoxyModel> {
+    void clearView(T t, View view);
+
+    int getMovementFlagsForModel(T t, int i);
+}

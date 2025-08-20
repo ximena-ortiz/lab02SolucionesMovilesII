@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@style/CustomAppTheme">
+        <item name="android:ambientShadowAlpha">1</item>
+        <item name="android:spotShadowAlpha">1</item>
+        <item name="android:outlineSpotShadowColor">@color/defaultOutlineSpotShadowColor</item>
+        <item name="android:outlineAmbientShadowColor">@color/defaultOutlineAmbientShadowColor</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>

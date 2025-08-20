@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x">
+    <RelativeLayout android:background="@drawable/bg_score_stat_details" android:layout_width="match_parent" android:layout_height="28dp" android:layout_marginBottom="6dp">
+        <com.google.android.material.imageview.ShapeableImageView android:id="@+id/team1ImageView" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_earth" android:layout_centerVertical="true" android:layout_marginStart="4dp" android:layout_alignParentStart="true" app:shapeAppearanceOverlay="@style/ImageView.Corner.All.Tiny"/>
+        <TextView android:ellipsize="end" android:id="@+id/team1TextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_centerVertical="true" android:layout_marginStart="12dp" android:layout_marginEnd="16dp" android:layout_toStartOf="@+id/scoreTextView" android:layout_toEndOf="@+id/team1ImageView" style="@style/Reg12"/>
+        <TextView android:id="@+id/scoreTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="@style/Bold16"/>
+        <TextView android:ellipsize="end" android:gravity="end" android:id="@+id/team2TextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lines="1" android:layout_centerVertical="true" android:layout_marginStart="16dp" android:layout_marginEnd="12dp" android:layout_toStartOf="@+id/team2ImageView" android:layout_toEndOf="@+id/scoreTextView" style="@style/Reg12"/>
+        <com.google.android.material.imageview.ShapeableImageView android:id="@+id/team2ImageView" android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_earth" android:layout_centerVertical="true" android:layout_marginEnd="4dp" android:layout_alignParentEnd="true" app:shapeAppearanceOverlay="@style/ImageView.Corner.All.Tiny"/>
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/webViewLayout" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.cardview.widget.CardView android:id="@+id/noInternetStub" android:background="@color/dtBackground05" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="8dp" app:layout_constraintHeight_max="200dp" app:layout_constraintTop_toTopOf="0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@+id/noInternetImageView" android:padding="4dp" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+                <View android:background="@drawable/bg_stat_nointernet" android:layout_width="match_parent" android:layout_height="match_parent"/>
+                <TextView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/noInternetConnectionNocaps" style="@style/Reg16"/>
+            </FrameLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

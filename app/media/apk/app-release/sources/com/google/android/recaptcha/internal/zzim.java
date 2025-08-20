@@ -1,0 +1,27 @@
+package com.google.android.recaptcha.internal;
+
+import l2.InterfaceC0625d;
+import n2.c;
+/* JADX INFO: Access modifiers changed from: package-private */
+/* loaded from: classes.dex */
+public final class zzim extends c {
+    /* synthetic */ Object zza;
+    final /* synthetic */ zzja zzb;
+    int zzc;
+    zzja zzd;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public zzim(zzja zzjaVar, InterfaceC0625d interfaceC0625d) {
+        super(interfaceC0625d);
+        this.zzb = zzjaVar;
+    }
+
+    @Override // n2.a
+    public final Object invokeSuspend(Object obj) {
+        Object zzE;
+        this.zza = obj;
+        this.zzc |= Integer.MIN_VALUE;
+        zzE = this.zzb.zzE(null, this);
+        return zzE;
+    }
+}

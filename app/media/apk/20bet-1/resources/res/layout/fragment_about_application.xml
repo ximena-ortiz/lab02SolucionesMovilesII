@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@color/dtBackground" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.softlabs.bet20.architecture.core.view.customViews.CustomActionBar android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/padding3x" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@+id/imgLogo" android:layout_width="232dp" android:layout_height="111dp" android:layout_marginTop="@dimen/margin3x" android:src="@drawable/ic_logo_login"/>
+            <TextView android:layout_gravity="center_horizontal" android:id="@+id/version_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" style="@style/Reg12_sf"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/bettingRulesView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin2x"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/mainSourceView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/termsView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/refundView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/privacyView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/faqView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/responsibleView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView android:id="@+id/aboutView" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

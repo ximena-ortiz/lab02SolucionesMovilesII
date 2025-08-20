@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="48dp" app:cardBackgroundColor="@color/transparent" app:cardCornerRadius="8dp" app:cardElevation="0dp">
+    <com.google.android.material.tabs.TabLayout android:id="@+id/tab_layout" android:background="@color/dtEvent70" android:layout_width="match_parent" android:layout_height="match_parent" app:tabIndicatorColor="@color/accent_gr_light" app:tabInlineLabel="true"/>
+</androidx.cardview.widget.CardView>

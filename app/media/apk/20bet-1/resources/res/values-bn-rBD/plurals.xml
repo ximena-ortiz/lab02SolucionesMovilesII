@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="one">%s ফলাফল</item>
+        <item quantity="other">%s ফলাফল</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="one">%s দিন বাকি</item>
+        <item quantity="other">%s দিন বাকি</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="one">%s ঘণ্টা বাকি</item>
+        <item quantity="other">%s বাকি ঘন্টা গুলো</item>
+    </plurals>
+</resources>

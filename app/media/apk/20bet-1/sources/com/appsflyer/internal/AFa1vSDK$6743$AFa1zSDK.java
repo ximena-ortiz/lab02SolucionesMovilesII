@@ -1,0 +1,12 @@
+package com.appsflyer.internal;
+/* loaded from: classes4.dex */
+enum AFa1vSDK$6743$AFa1zSDK {
+    HOOKING("hk"),
+    DEBUGGABLE("dbg");
+    
+    public String AFInAppEventType;
+
+    AFa1vSDK$6743$AFa1zSDK(String str) {
+        this.AFInAppEventType = str;
+    }
+}

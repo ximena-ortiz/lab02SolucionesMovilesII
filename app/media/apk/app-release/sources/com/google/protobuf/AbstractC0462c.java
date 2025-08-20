@@ -1,0 +1,40 @@
+package com.google.protobuf;
+/* renamed from: com.google.protobuf.c  reason: case insensitive filesystem */
+/* loaded from: classes.dex */
+public abstract class AbstractC0462c {
+
+    /* renamed from: a  reason: collision with root package name */
+    public static final Class f4487a;
+
+    /* renamed from: b  reason: collision with root package name */
+    public static final boolean f4488b;
+
+    static {
+        Class<?> cls;
+        boolean z3;
+        Class<?> cls2 = null;
+        try {
+            cls = Class.forName("libcore.io.Memory");
+        } catch (Throwable unused) {
+            cls = null;
+        }
+        f4487a = cls;
+        try {
+            cls2 = Class.forName("org.robolectric.Robolectric");
+        } catch (Throwable unused2) {
+        }
+        if (cls2 != null) {
+            z3 = true;
+        } else {
+            z3 = false;
+        }
+        f4488b = z3;
+    }
+
+    public static boolean a() {
+        if (f4487a != null && !f4488b) {
+            return true;
+        }
+        return false;
+    }
+}

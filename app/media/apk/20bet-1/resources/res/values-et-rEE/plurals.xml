@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="one">%s tulemus</item>
+        <item quantity="other">%s tulemid</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="one">%s päev jäänud</item>
+        <item quantity="other">%s päeva jäänud</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="one">%s tund jäänud</item>
+        <item quantity="other">%s tundi jäänud</item>
+    </plurals>
+</resources>

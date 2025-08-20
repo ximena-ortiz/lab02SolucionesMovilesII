@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" app:behavior_hideable="false" app:layout_behavior="com.softlabs.bet20.architecture.features.betslip.presentation.behaviors.TaxesBehavior">
+    <androidx.compose.ui.platform.ComposeView android:id="@+id/comboBoostView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:layout_marginEnd="16dp" app:layout_constraintBottom_toTopOf="@+id/bottomSheetLayout" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0"/>
+    <include android:id="@+id/menuBetLayout" layout="@layout/layout_bet_menu"/>
+    <include android:id="@+id/taxesLayout" android:visibility="gone" layout="@layout/layout_taxes"/>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="comboboost_outcomes">
+        <item quantity="zero">%s rezultāti</item>
+        <item quantity="one">%s iznākums</item>
+        <item quantity="other">%s iznākumi</item>
+    </plurals>
+    <plurals name="dayLeft">
+        <item quantity="zero">%s atlikusi diena</item>
+        <item quantity="one">%s atlikušas dienas</item>
+        <item quantity="other">%s atlikušas dienas</item>
+    </plurals>
+    <plurals name="hoursLeft">
+        <item quantity="zero">%s stunda atlikušas</item>
+        <item quantity="one">%s stundas atlikušas</item>
+        <item quantity="other">%s stundas atlikušas</item>
+    </plurals>
+</resources>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<EditText xmlns:android="http://schemas.android.com/apk/res/android" android:textColor="@color/dtWhite" android:id="@+id/code_edit_text" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="48dp" android:lines="1" android:selectAllOnFocus="true" android:maxLength="6" android:inputType="textNoSuggestions" android:privateImeOptions="disableToolbar=true" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/cursor_color_green" style="@style/RegEditText"/>

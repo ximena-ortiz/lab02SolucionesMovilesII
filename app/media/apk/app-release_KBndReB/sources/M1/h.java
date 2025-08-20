@@ -1,0 +1,7 @@
+package M1;
+/* loaded from: classes.dex */
+public interface h {
+    void a(g gVar);
+
+    void b();
+}

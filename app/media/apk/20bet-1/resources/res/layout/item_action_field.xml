@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.softlabs.bet20.architecture.core.view.customViews.ActionFieldView xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/actionField" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:layout_marginHorizontal="@dimen/margin2x"/>

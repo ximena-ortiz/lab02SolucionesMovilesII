@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:background="@drawable/bg_dialog_invalid_inset" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin5x" android:layout_marginTop="@dimen/margin2x" android:layout_marginRight="@dimen/margin5x" android:text="@string/filterMyBets" android:textAlignment="center" android:layout_marginHorizontal="@dimen/margin5x" style="@style/Bold24"/>
+    <include android:id="@+id/itemAll" layout="@layout/dialog_mybets_filter_item"/>
+    <include android:id="@+id/itemWon" layout="@layout/dialog_mybets_filter_item"/>
+    <include android:id="@+id/itemPending" layout="@layout/dialog_mybets_filter_item"/>
+    <include android:id="@+id/itemLost" layout="@layout/dialog_mybets_filter_item"/>
+    <include android:id="@+id/itemReturned" layout="@layout/dialog_mybets_filter_item"/>
+    <include android:id="@+id/itemCashouted" layout="@layout/dialog_mybets_filter_item"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginTop="@dimen/margin3x" android:layout_marginRight="@dimen/margin2x" android:layout_marginBottom="@dimen/margin2x" android:weightSum="2" android:layout_marginHorizontal="@dimen/margin2x">
+        <Button android:id="@+id/noButton" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/largeButtonHeight" android:text="@string/cancel" android:layout_weight="1" android:textAllCaps="true" style="@style/Bold16"/>
+        <com.softlabs.bet20.architecture.core.view.customViews.animated.GreenButtonView android:id="@+id/yesButton" android:layout_width="match_parent" android:layout_height="@dimen/largeButtonHeight" android:layout_weight="1"/>
+    </LinearLayout>
+</LinearLayout>

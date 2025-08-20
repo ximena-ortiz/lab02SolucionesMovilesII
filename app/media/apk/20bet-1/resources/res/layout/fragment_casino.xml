@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:background="@color/dtBackground" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.softlabs.bet20.architecture.features.casino.presentation.views.CasinoActionBar android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <com.softlabs.bet20.architecture.features.casino.presentation.epoxy.models.SearchProvidersModel android:id="@+id/searchProvidersModel" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        <com.airbnb.epoxy.EpoxyRecyclerView android:id="@+id/epoxyView" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </LinearLayout>
+    <com.softlabs.bet20.architecture.features.casino.presentation.views.FadeBackgroundView android:id="@+id/fadeBackgroundView" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</FrameLayout>

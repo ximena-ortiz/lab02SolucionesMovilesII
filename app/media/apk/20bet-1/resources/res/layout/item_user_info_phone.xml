@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:id="@+id/phoneHolder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:contentDescription="phoneSectionHolder" android:layout_marginHorizontal="@dimen/margin2x">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:id="@+id/phoneFlagAction" android:background="@drawable/bg_textinputlayout_border" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="@dimen/inputHeight" android:contentDescription="phoneFlagAction">
+            <TextView android:textSize="16sp" android:textColor="@color/dtWhite" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/margin2x" android:layout_marginRight="@dimen/margin2x" android:text="@string/code" android:layout_marginHorizontal="@dimen/margin2x" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </FrameLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@+id/phoneFlagHolder" android:background="@drawable/bg_textinputlayout_border" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/inputHeight" android:contentDescription="phoneFlagHolder">
+            <TextView android:textSize="12sp" android:textColor="@color/dtGrayFont" android:id="@+id/phoneCodeLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/margin1x" android:text="@string/code" android:layout_marginStart="@dimen/margin1_5x" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0"/>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2dp" app:layout_constraintStart_toStartOf="@+id/phoneCodeLabel" app:layout_constraintTop_toBottomOf="@+id/phoneCodeLabel">
+                <FrameLayout android:layout_gravity="center" android:id="@+id/imageViewPhoneHolder" android:background="@drawable/bg_phone_flag" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginTop="1dp" android:layout_marginEnd="@dimen/margin1x">
+                    <ImageView android:id="@+id/phoneFlag" android:padding="1dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_earth"/>
+                </FrameLayout>
+                <TextView android:id="@+id/phoneCode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+254" android:layout_marginEnd="@dimen/margin1_5x" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toEndOf="@+id/phoneFlag" app:layout_constraintTop_toBottomOf="@+id/phoneCodeLabel" style="@style/body1"/>
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/margin1x">
+            <include android:id="@+id/phoneView" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="0" app:layout_constraintEnd_toEndOf="0" app:layout_constraintStart_toStartOf="0" app:layout_constraintTop_toTopOf="0" layout="@layout/view_input_field"/>
+            <com.softlabs.bet20.architecture.core.view.customViews.TimerButton android:id="@+id/sendButton" android:layout_width="50dp" android:layout_height="match_parent" android:layout_margin="8dp" android:contentDescription="sendButton" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <include android:id="@+id/smsView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/view_input_field"/>
+</LinearLayout>

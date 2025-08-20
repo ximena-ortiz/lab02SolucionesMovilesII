@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="horizontal" android:id="@+id/emailInputHolder" android:background="@drawable/bg_textinputlayout_border" android:layout_width="match_parent" android:layout_height="match_parent" android:contentDescription="inputHolder">
+        <FrameLayout android:id="@+id/emailInputContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.google.android.material.textfield.TextInputLayout android:theme="@style/TextInputLayoutAppearance" android:textColorHint="@color/dtWhite" android:id="@+id/emailInputLayout" android:layout_width="match_parent" android:layout_height="@dimen/inputHeight" android:hint="@string/email" android:layout_weight="1" android:contentDescription="inputLayout" app:boxStrokeWidth="0dp" app:boxStrokeWidthFocused="0dp" app:hintTextColor="@color/dtGrayFont" app:placeholderTextColor="@color/dtWhite">
+                <com.google.android.material.textfield.TextInputEditText android:textColor="@color/dtWhite" android:id="@+id/emailInputText" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:lines="1" android:inputType="textEmailAddress" android:contentDescription="inputText" android:textCursorDrawable="@drawable/cursor_color" android:paddingEnd="66dp"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.softlabs.bet20.architecture.core.view.customViews.TimerButton android:layout_gravity="end|center_vertical" android:id="@+id/sendButton" android:layout_width="50dp" android:layout_height="match_parent" android:layout_margin="8dp" android:contentDescription="sendButton" app:layout_constraintEnd_toEndOf="0" app:layout_constraintTop_toTopOf="0"/>
+        </FrameLayout>
+    </LinearLayout>
+    <TextView android:textColor="@color/salmon" android:id="@+id/inputEmailError" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:contentDescription="inputError" style="@style/sub1"/>
+    <View android:id="@+id/spacer" android:layout_width="match_parent" android:layout_height="8dp"/>
+    <include android:id="@+id/emailCodeView" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/view_input_field"/>
+</LinearLayout>
